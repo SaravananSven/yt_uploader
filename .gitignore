@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Credentials and tokens
+client_secret.json
+token.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Media files (optional, remove these if you want to upload the videos/audio)
+*.mp4
+*.mp3
